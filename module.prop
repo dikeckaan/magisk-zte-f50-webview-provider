@@ -1,0 +1,7 @@
+id=webview-provider
+name=WebView Provider (Google WebView)
+version=v2.0.1
+versionCode=4
+author=kaandikec
+description=Ships Google WebView (system app) and registers it as the system WebView provider via a product overlay — the stock ZTE F50 has no usable WebView, so apps with embedded web views (and Android System WebView consumers) crash or render blank without it. Systemless, no /system writes. Note: ~247MB (bundled WebView APK).
+updateJson=https://raw.githubusercontent.com/dikeckaan/magisk-zte-f50-webview-provider/main/update.json

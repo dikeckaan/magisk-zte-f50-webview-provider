@@ -1,0 +1,7 @@
+{
+    "version": "v2.0.1",
+    "versionCode": 4,
+    "zipUrl": "https://github.com/dikeckaan/magisk-zte-f50-webview-provider/releases/download/v2.0.1/webview-provider-v2.0.1.zip",
+    "sha256": "0658ae73c9e76cafc90b56f94f406dc6a53235140d77f0dc7b6219a357edb419",
+    "changelog": "https://raw.githubusercontent.com/dikeckaan/magisk-zte-f50-webview-provider/main/CHANGELOG.md"
+}
